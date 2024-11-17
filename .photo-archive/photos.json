@@ -1,1 +1,8 @@
-[]
+[
+ {
+  "path": "source/_static/logo.jpg",
+  "bytes": 64458,
+  "sha256": "e63e7b2f0f8cf22529b7b0e06888b0e09b428c683395c0e36ce2ba8c7c99c5f8",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/e6/e63e7b2f0f8cf22529b7b0e06888b0e09b428c683395c0e36ce2ba8c7c99c5f8.jpg"
+ }
+]
