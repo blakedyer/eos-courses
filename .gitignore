@@ -1,3 +1,6 @@
+*.ipynb
+build/*
+Link to *
 
 # Backblaze photographic inputs
 /source/_static/logo.jpg
