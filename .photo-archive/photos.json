@@ -1,5 +1,29 @@
 [
  {
+  "path": "source/_static/hero/eos240-field.jpg",
+  "bytes": 849686,
+  "sha256": "25792e872ae60c931b95fe2c79dc2c0e68ca01cd4d1b68923016ec99ed67507b",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/25/25792e872ae60c931b95fe2c79dc2c0e68ca01cd4d1b68923016ec99ed67507b.jpg"
+ },
+ {
+  "path": "source/_static/hero/eos408-field.jpg",
+  "bytes": 949257,
+  "sha256": "70d1cf31d8bd6ec50f357cca8a592604a1bb4ebc234f89ec17e4b373c675f442",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/70/70d1cf31d8bd6ec50f357cca8a592604a1bb4ebc234f89ec17e4b373c675f442.jpg"
+ },
+ {
+  "path": "source/_static/hero/eos423-field.jpg",
+  "bytes": 634892,
+  "sha256": "373eaef84245aa2682b1115fca4b50b48cc2ee5d16a1cd7d688075ca99b38ec0",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/37/373eaef84245aa2682b1115fca4b50b48cc2ee5d16a1cd7d688075ca99b38ec0.jpg"
+ },
+ {
+  "path": "source/_static/hero/teaching-home.jpg",
+  "bytes": 1082319,
+  "sha256": "c512a3219938a5ec5e531300eea2457b21e53220c7619b28f2bc75140d3f28e4",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/c5/c512a3219938a5ec5e531300eea2457b21e53220c7619b28f2bc75140d3f28e4.jpg"
+ },
+ {
   "path": "source/_static/logo.jpg",
   "bytes": 64458,
   "sha256": "e63e7b2f0f8cf22529b7b0e06888b0e09b428c683395c0e36ce2ba8c7c99c5f8",

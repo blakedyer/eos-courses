@@ -1,8 +1,13 @@
 build/*
+.venv/
 Link to *
 .ipynb_checkpoints/update_outlines-checkpoint.py
 .ipynb_checkpoints/Untitled-checkpoint.ipynb
 *.ipynb
 
 # Backblaze photographic inputs
+/source/_static/hero/eos240-field.jpg
+/source/_static/hero/eos408-field.jpg
+/source/_static/hero/eos423-field.jpg
+/source/_static/hero/teaching-home.jpg
 /source/_static/logo.jpg
